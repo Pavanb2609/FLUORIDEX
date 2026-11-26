@@ -1,0 +1,35 @@
+name: Feature Request
+description: Suggest an enhancement for FLUORIDEX
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please keep in mind FLUORIDEX's scope: authorized research and reproduction of CVE-2023-40129 and CVE-2023-35673. Requests that add offensive capability beyond responsibly demonstrating these CVEs (fuzzers, payload delivery, persistence) are out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / motivation
+      description: What are you trying to do that FLUORIDEX doesn't support today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the feature or change you'd like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds or alternative approaches you've thought about.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope confirmation
+      options:
+        - label: This request stays within authorized, lawful security research.
+          required: true

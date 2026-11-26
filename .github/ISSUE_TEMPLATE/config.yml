@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability in FLUORIDEX
+    url: https://github.com/Pavanb2609/FLUORIDEX/security/advisories/new
+    about: Please report security flaws in FLUORIDEX privately, not as a public issue. See SECURITY.md.
